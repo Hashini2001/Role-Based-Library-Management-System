@@ -1,0 +1,13 @@
+.book-manager-container {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+  justify-content: center;
+}

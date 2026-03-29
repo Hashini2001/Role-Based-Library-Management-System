@@ -1,0 +1,27 @@
+/* BookCard.css */
+
+.book-card {
+  background-color: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin: 15px auto;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+  transition: transform 0.2s;
+}
+
+.book-card:hover {
+  transform: scale(1.02);
+}
+
+.book-card h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.book-card p {
+  margin: 5px 0;
+  font-size: 14px;
+}

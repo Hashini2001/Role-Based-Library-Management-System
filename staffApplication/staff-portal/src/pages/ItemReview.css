@@ -1,0 +1,21 @@
+.item-review {
+  padding: 30px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.review-card {
+  background-color: #f9f9f9;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.review-card strong {
+  font-size: 18px;
+}
+
+.review-card label {
+  margin-right: 20px;
+}
